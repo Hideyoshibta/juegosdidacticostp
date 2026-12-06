@@ -277,3 +277,22 @@ a{color:var(--morado)}
 .pie .marca-logo i:nth-child(4){background:var(--amarillo-suave)}
 .collage .tel-collage{position:absolute;right:4%;top:2%;width:46%}
 .set .foto-abajo{object-position:50% 80%}
+
+/* Página legal (privacidad) */
+.legal{background:var(--crema);padding-block:40px 72px}
+.legal-in{max-width:760px}
+.legal-eyebrow{font:700 .85rem var(--f-titulo);color:var(--morado);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.legal h1{font-size:clamp(2rem,6vw,2.8rem);margin-bottom:14px}
+.legal-lead{font-size:1.1rem;color:var(--tinta-suave);margin-bottom:24px}
+.legal-indice{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.legal-indice a{font:600 .9rem var(--f-titulo);text-decoration:none;color:var(--tinta);background:#fff;border:2px solid var(--linea);border-radius:999px;padding:6px 12px}
+.legal-indice a:hover{border-color:var(--morado)}
+.legal section{background:#fff;border:2px solid var(--linea);border-radius:20px;padding:20px 22px;margin-bottom:14px}
+.legal h2{font-size:1.35rem;margin-bottom:10px}
+.legal h3{font-size:1.05rem;margin:16px 0 6px}
+.legal p{color:var(--tinta-suave);margin-bottom:10px}
+.legal ul{margin:0 0 10px;padding-left:1.2em;color:var(--tinta-suave)}
+.legal li{margin:6px 0}
+.legal li::marker{color:var(--morado)}
+.legal strong{color:var(--tinta)}
+.legal-volver{margin-top:24px;text-align:center}
