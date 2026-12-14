@@ -1,7 +1,7 @@
 (function () {
   // Enlace CSV de la pestaña "Rastreo" publicada desde Google Sheets
   // (Archivo > Compartir > Publicar en la Web > Rastreo > .csv). Vacío = solo funciona el pedido de prueba.
-  var FUENTE = '';
+  var FUENTE = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQUFlebrWbrJx86i0IyCja_qr1iVNz4JrdnxtoNCKbgznO_EfYrgcBSUOGRN6BtRcNhNGJXLSD9g1uI/pub?gid=1962026167&single=true&output=csv';
 
   var PRUEBA = [{ codigo: 'TP-0000-DEMO', estado: 'En camino', combo: 'Trío completo', actualizado: '14/12/2026', nota: 'Llega hoy entre 2 y 6 p. m.' }];
 
