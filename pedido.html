@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://cloudflareinsights.com; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex">
+  <title>Rastrea tu pedido · TP Learning | Juegos Didácticos TP</title>
+  <meta name="description" content="Consulta en qué va tu pedido de cubos TP Learning con el código que te enviamos por WhatsApp.">
+  <link rel="canonical" href="https://juegosdidacticostp.com/pedido.html">
+  <meta name="theme-color" content="#FACC30">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/tp.css">
+  <script src="assets/js/tp.js" defer></script>
+  <script src="assets/js/pedido.js" defer></script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6ac22347f4af4f8aad884b9993f9ce6d"}'></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="barra" id="barra">
+  <div class="barra-in">
+    <a class="marca" href="/" aria-label="TP Learning, inicio">
+      <span class="marca-logo" aria-hidden="true"><i>T</i><i>P</i><i></i><i></i></span>
+      <span class="marca-nombre">TP Learning</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="/#como-funciona">Cómo funciona</a>
+      <a href="/#explorar">Explorar</a>
+      <a href="/#familias">Para familias</a>
+      <a href="/#preguntas">Preguntas</a>
+      <a href="/#cubos">Cubos</a>
+    </nav>
+    <div class="barra-acciones">
+      <a class="boton boton-sm" href="https://github.com/Hideyoshibta/juegosdidacticostp/releases/latest/download/app-release.apk" rel="noopener">Descargar la app</a>
+      <button class="menu-boton" id="menuBoton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido" class="rastreo">
+  <div class="contenedor rastreo-in">
+    <p class="legal-eyebrow">Rastreo de pedidos</p>
+    <h1>¿En qué va mi <span class="ficha">pedido</span>?</h1>
+    <p class="rastreo-lead">Escribe el código que te enviamos por WhatsApp. Se ve así: <strong>TP-0123-AB7K</strong>.</p>
+
+    <form class="rastreo-form" id="formRastreo" novalidate>
+      <label for="codigo">Código del pedido</label>
+      <div class="rastreo-fila">
+        <input id="codigo" name="codigo" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="TP-0000-XXXX" maxlength="20" required>
+        <button class="boton" type="submit">Rastrear</button>
+      </div>
+    </form>
+
+    <div id="resultado" class="rastreo-resultado" aria-live="polite"></div>
+
+    <section class="rastreo-ayuda">
+      <h2>¿No encuentras tu código o tienes dudas?</h2>
+      <p>Escríbenos y te contamos en qué va tu pedido.</p>
+      <a class="boton boton-wa" href="https://wa.me/573163399222?text=Hola!%20Quiero%20saber%20en%20qu%C3%A9%20va%20mi%20pedido" rel="noopener noreferrer" target="_blank">Escribir por WhatsApp</a>
+    </section>
+  </div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie-in">
+    <div class="pie-marca">
+      <span class="marca-logo grande" aria-hidden="true"><i>T</i><i>P</i><i></i><i></i></span>
+      <p><strong>TP Learning</strong>, de Juegos Didácticos TP. Cubos didácticos y una app para aprender jugando, hechos en Bogotá.</p>
+    </div>
+    <nav class="pie-col" aria-label="Explorar">
+      <h3>Explorar</h3>
+      <a href="/#como-funciona">Cómo funciona</a>
+      <a href="/#explorar">Mundos</a>
+      <a href="/#familias">Para familias</a>
+      <a href="/#cubos">Cubos</a>
+    </nav>
+    <nav class="pie-col" aria-label="Ayuda">
+      <h3>Ayuda</h3>
+      <a href="/#preguntas">Preguntas frecuentes</a>
+      <a href="/pedido.html" aria-current="page">Rastrear mi pedido</a>
+      <a href="https://wa.me/573163399222" rel="noopener noreferrer" target="_blank">Contacto por WhatsApp</a>
+      <a href="/privacidad.html">Política de privacidad</a>
+    </nav>
+  </div>
+  <p class="pie-legal">© 2026 Juegos Didácticos TP · juegosdidacticostp.com</p>
+</footer>
+</body>
+</html>
